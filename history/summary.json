@@ -12,7 +12,7 @@
     "uptimeYear": "94.50%",
     "time": 2303,
     "timeDay": 3609,
-    "timeWeek": 2999,
+    "timeWeek": 2963,
     "timeMonth": 2898,
     "timeYear": 2806,
     "dailyMinutesDown": {
@@ -47,17 +47,17 @@
     "url": "https://www.canada.ca/en/shared-services.html",
     "icon": "https://icons.duckduckgo.com/ip3/www.canada.ca.ico",
     "slug": "shared-services-canada-gc-site",
-    "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "97.31%",
-    "uptimeWeek": "85.36%",
-    "uptimeMonth": "90.39%",
-    "uptimeYear": "98.93%",
-    "time": 864,
-    "timeDay": 0,
-    "timeWeek": 186,
+    "status": "up",
+    "uptime": "99.23%",
+    "uptimeDay": "52.54%",
+    "uptimeWeek": "84.23%",
+    "uptimeMonth": "88.92%",
+    "uptimeYear": "98.80%",
+    "time": 860,
+    "timeDay": 193,
+    "timeWeek": 176,
     "timeMonth": 196,
-    "timeYear": 438,
+    "timeYear": 437,
     "dailyMinutesDown": {
       "2026-03-06": 48,
       "2026-05-23": 58,
@@ -79,7 +79,7 @@
       "2026-12-02": 531,
       "2026-12-05": 474,
       "2026-12-06": 432,
-      "2026-12-09": 39
+      "2026-12-09": 683
     }
   },
   {
@@ -95,7 +95,7 @@
     "uptimeYear": "100.00%",
     "time": 180,
     "timeDay": 202,
-    "timeWeek": 143,
+    "timeWeek": 146,
     "timeMonth": 164,
     "timeYear": 177,
     "dailyMinutesDown": {}
@@ -113,7 +113,7 @@
     "uptimeYear": "100.00%",
     "time": 182,
     "timeDay": 247,
-    "timeWeek": 205,
+    "timeWeek": 209,
     "timeMonth": 196,
     "timeYear": 182,
     "dailyMinutesDown": {}
@@ -131,7 +131,7 @@
     "uptimeYear": "100.00%",
     "time": 100,
     "timeDay": 142,
-    "timeWeek": 119,
+    "timeWeek": 116,
     "timeMonth": 134,
     "timeYear": 100,
     "dailyMinutesDown": {}
