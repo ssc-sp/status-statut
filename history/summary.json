@@ -49,9 +49,9 @@
     "slug": "shared-services-canada-gc-site",
     "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "84.23%",
-    "uptimeMonth": "88.92%",
+    "uptimeDay": "97.91%",
+    "uptimeWeek": "83.93%",
+    "uptimeMonth": "88.85%",
     "uptimeYear": "98.80%",
     "time": 854,
     "timeDay": 0,
@@ -80,7 +80,7 @@
       "2026-12-05": 474,
       "2026-12-06": 432,
       "2026-12-09": 683,
-      "2026-12-11": 0
+      "2026-12-11": 30
     }
   },
   {
