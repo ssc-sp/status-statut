@@ -48,11 +48,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.canada.ca.ico",
     "slug": "shared-services-canada-gc-site",
     "status": "down",
-    "uptime": "98.83%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "66.13%",
-    "uptimeMonth": "83.31%",
-    "uptimeYear": "98.16%",
+    "uptime": "98.82%",
+    "uptimeDay": "96.08%",
+    "uptimeWeek": "65.57%",
+    "uptimeMonth": "83.18%",
+    "uptimeYear": "98.14%",
     "time": 820,
     "timeDay": 198,
     "timeWeek": 276,
@@ -85,7 +85,7 @@
       "2026-12-14": 1090,
       "2026-12-13": 848,
       "2026-12-15": 980,
-      "2026-12-18": 0
+      "2026-12-18": 56
     }
   },
   {
